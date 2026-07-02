@@ -1,0 +1,67 @@
+10:58:17.542 [main] INFO  api.test.UserTest - ***************Creating User******************
+10:58:21.318 [main] INFO  api.test.UserTest - ***************User is created******************
+10:58:21.336 [main] INFO  api.test.UserTest - ***************Reading User******************
+10:58:22.627 [main] INFO  api.test.UserTest - ***************User is read******************
+10:58:22.631 [main] INFO  api.test.UserTest - ***************Updating User******************
+10:58:25.055 [main] INFO  api.test.UserTest - ***************User is updated******************
+10:58:25.059 [main] INFO  api.test.UserTest - ***************Deleting User******************
+10:58:26.321 [main] INFO  api.test.UserTest - ***************User is deleted******************
+11:17:23.671 [main] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:17:27.078 [main] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:17:27.530 [main] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:22:09.088 [main] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:22:12.599 [main] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:22:12.619 [main] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:22:14.031 [main] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:22:14.035 [main] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:22:16.317 [main] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:22:16.320 [main] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:22:17.453 [main] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************
+11:27:27.765 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:27:31.528 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:27:31.545 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:27:32.915 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:27:32.919 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:27:35.493 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:27:35.496 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:27:36.604 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************
+11:30:45.274 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:30:48.652 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:30:48.671 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:30:50.045 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:30:50.048 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:30:52.403 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:30:52.405 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:30:53.513 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************
+11:31:14.765 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:31:18.411 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:31:18.430 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:31:19.583 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:31:19.587 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:31:21.936 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:31:21.938 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:31:23.064 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************
+11:36:59.115 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:37:02.642 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:37:02.661 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:37:04.037 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:37:04.040 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:37:06.412 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:37:06.414 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:37:07.532 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************
+11:45:54.416 [Test worker] INFO  api.test.UserTest - ***************Creating User******************
+11:45:57.646 [Test worker] INFO  api.test.UserTest - ***************User is created******************
+11:45:57.670 [Test worker] INFO  api.test.UserTest - ***************Reading User******************
+11:45:58.823 [Test worker] INFO  api.test.UserTest - ***************User is read******************
+11:45:58.825 [Test worker] INFO  api.test.UserTest - ***************Updating User******************
+11:46:01.181 [Test worker] INFO  api.test.UserTest - ***************User is updated******************
+11:46:01.183 [Test worker] INFO  api.test.UserTest - ***************Deleting User******************
+11:46:02.387 [Test worker] INFO  api.test.UserTest - ***************User is deleted******************
+11:46:02.480 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Creating User******************
+11:46:03.606 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is created******************
+11:46:03.609 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Reading User******************
+11:46:04.840 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is read******************
+11:46:04.843 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Updating User******************
+11:46:07.392 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is updated******************
+11:46:07.395 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************Deleting User******************
+11:46:08.708 [Test worker] INFO  api.test.UserFromPropertiesTest - ***************User is deleted******************

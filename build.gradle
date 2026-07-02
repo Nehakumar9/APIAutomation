@@ -1,0 +1,66 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+java {
+    sourceCompatibility = JavaVersion.VERSION_21 // Match your current JDK 21 environment
+    targetCompatibility = JavaVersion.VERSION_21
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Standard compiler configuration configuration
+}
+
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // TestNG Dependency (Replaces JUnit entirely)
+    testImplementation 'org.testng:testng:7.10.2'
+    // Rest Assured Core
+    testImplementation 'io.rest-assured:rest-assured:5.1.1'
+
+    // Rest Assured JSON Path
+    testImplementation 'io.rest-assured:json-path:5.1.1'
+
+    // Org.Json Library
+    implementation 'org.json:json:20220320'
+
+    // Apache POI (For Excel .xls files)
+    implementation 'org.apache.poi:poi:5.2.5'
+
+    // Apache POI OOXML (For Excel .xlsx files - highly recommended)
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+
+    testImplementation 'com.github.javafaker:javafaker:1.0.2'
+    // 1. FIXES SERIALIZATION ERROR: Object mapper to convert Java objects into JSON
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.0'
+
+    // 2. FIXES SLF4J WARNING: Logger implementation to silence the terminal warning
+    testImplementation 'org.slf4j:slf4j-simple:1.7.36'
+
+    // Extent Reports Dependency
+    testImplementation 'com.aventstack:extentreports:5.1.1'
+
+    // Log4j2 Dependencies
+    implementation 'org.apache.logging.log4j:log4j-api:2.23.1'
+    implementation 'org.apache.logging.log4j:log4j-core:2.23.1'
+
+
+}
+
+test {
+    // Tells Gradle to run tests using the TestNG engine engine instead of JUnit
+    useTestNG() {
+        // Optional: Reference your text suite file configuration directly if needed
+         suites 'src/test/resources/testng.xml'
+    }
+
+    // Ensures console logging output prints live test updates to the terminal panel
+    testLogging {
+        events "passed", "skipped", "failed"
+    }
+}

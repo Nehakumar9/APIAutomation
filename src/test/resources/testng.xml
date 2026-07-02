@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <!-- Register ExtentReportManager to capture TestNG events and generate the Extent report -->
+        <listener class-name="api.utilities.ExtentReportManager"/>
+    </listeners>
+    <test name="Test">
+        <classes>
+            <class name="api.test.UserTest"/>
+            <class name="api.test.UserFromPropertiesTest"/>
+<!--            <class name="api.test.DataDrivenTests"/>-->
+        </classes>
+    </test>
+</suite>
